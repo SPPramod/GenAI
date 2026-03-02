@@ -1,0 +1,586 @@
+**Indian Penal Code (IPC) - Overview**
+
+**1. Introduction**
+   - Background and History of IPC
+   - Objectives and Scope
+   - Structure of the IPC
+
+**2. General Explanations**
+   - Definitions under IPC
+   - Territorial and Extra-Territorial Jurisdiction
+
+**3. Punishments**
+   - Types of Punishments
+   - General Rules for Punishments
+
+**4. General Exceptions**
+   - Mistake of Fact
+   - Judicial Acts
+   - Accident and Necessity
+   - Infancy, Insanity, and Intoxication
+   - Consent
+   - Private Defense
+
+**5. Offenses Against the State**
+   - Waging War Against the State (Section 121-123)
+   - Sedition (Section 124A)
+   - Unlawful Activities (Section 153A, 153B)
+
+**6. Offenses Relating to Public Tranquility**
+   - Unlawful Assembly (Section 141-145)
+   - Rioting (Section 146-148)
+   - Affray (Section 159-160)
+
+**7. Offenses Relating to Human Body**
+   - Culpable Homicide and Murder (Section 299-302)
+   - Attempt to Murder (Section 307)
+   - Hurt and Grievous Hurt (Section 319-326)
+   - Criminal Force and Assault (Section 349-354)
+   - Kidnapping and Abduction (Section 359-363)
+   
+**8. Offenses Against Property**
+   - Theft (Section 378-382)
+   - Extortion (Section 383-389)
+   - Robbery and Dacoity (Section 390-402)
+   - Criminal Misappropriation of Property (Section 403-404)
+   - Criminal Breach of Trust (Section 405-409)
+   - Cheating and Fraud (Section 415-420)
+
+**9. Offenses Relating to Documents and Property Marks**
+   - Forgery (Section 463-477A)
+   - Counterfeiting (Section 489A-489E)
+
+**10. Offenses Affecting Public Health, Safety, and Morals**
+   - Adulteration of Food and Drugs (Section 272-276)
+   - Public Nuisance (Section 268-294A)
+   - Obscene Acts and Songs (Section 292-294)
+
+**11. Offenses Relating to Marriage**
+   - Bigamy (Section 494-495)
+   - Adultery (Section 497, now decriminalized)
+   - Cruelty by Husband or Relatives (Section 498A)
+
+**12. Defamation**
+   - Definition and Elements (Section 499-500)
+   - Exceptions
+
+**13. Criminal Intimidation, Insult, and Annoyance**
+   - Criminal Intimidation (Section 503-506)
+   - Insult and Annoyance (Section 509)
+
+**14. Attempts to Commit Offenses**
+   - General Principles (Section 511)
+   - Specific Provisions for Attempt
+
+
+1. IPC Section 1 - Title and extent of operation of the Code
+2. IPC Section 2 - Punishment of offences committed within India
+3. IPC Section 3 - Punishment of offences committed beyond but which by law may be tried within India
+4. IPC Section 4 - Extension of Code to extra-territorial offences
+5. IPC Section 5 - Certain laws not to be affected by this Act
+6. IPC Section 6 - Definitions in the Code to be understood subject to exceptions
+7. IPC Section 7 - Sense of expression once explained
+8. IPC Section 8 - Gender
+9. IPC Section 9 - Number
+10. IPC Section 10 - "Man", "Woman"
+11. IPC Section 11 - "Person"
+12. IPC Section 12 - "Public"
+13. IPC Section 13 - "Queen"
+14. IPC Section 14 - "Servant of Government"
+15. IPC Section 15 - "British India"
+16. IPC Section 16 - "Government of India"
+17. IPC Section 17 - "Government"
+18. IPC Section 18 - "India"
+19. IPC Section 19 - "Judge"
+20. IPC Section 20 - "Court of Justice"
+21. IPC Section 21 - "Public Servant"
+22. IPC Section 22 - "Movable Property"
+23. IPC Section 23 - "Wrongful Gain" and "Wrongful Loss"
+24. IPC Section 24 - "Dishonestly"
+25. IPC Section 25 - "Fraudulently"
+26. IPC Section 26 - "Reason to believe"
+27. IPC Section 27 - Property in possession of wife, clerk, or servant
+28. IPC Section 28 - "Counterfeit"
+29. IPC Section 29 - "Document"
+30. IPC Section 30 - "Valuable Security"
+31. IPC Section 31 - "A Will"
+32. IPC Section 32 - Words referring to acts include illegal omissions
+33. IPC Section 33 - "Act", "Omission"
+34. IPC Section 34 - Acts done by several persons in furtherance of common intention
+35. IPC Section 35 - When such an act is criminal by reason of its being done with a criminal knowledge or intention
+36. IPC Section 36 - Effect caused partly by act and partly by omission
+37. IPC Section 37 - Co-operation by doing one of several acts constituting an offence
+38. IPC Section 38 - Persons concerned in criminal act may be guilty of different offences
+39. IPC Section 39 - "Voluntarily"
+40. IPC Section 40 - "Offence"
+41. IPC Section 41 - "Special Law"
+42. IPC Section 42 - "Local Law"
+43. IPC Section 43 - "Illegal", "Legally Bound to Do"
+44. IPC Section 44 - "Injury"
+45. IPC Section 45 - "Life"
+46. IPC Section 46 - "Death"
+47. IPC Section 47 - "Animal"
+48. IPC Section 48 - "Vessel"
+49. IPC Section 49 - "Year", "Month"
+50. IPC Section 50 - "Section"
+51. IPC Section 51 - "Oath"
+52. IPC Section 52 - "Good Faith"
+53. IPC Section 53 - Punishments
+54. IPC Section 54 - Commutation of sentence of death
+55. IPC Section 55 - Commutation of sentence of imprisonment for life
+56. IPC Section 56 - Special provision for European and American convicts
+57. IPC Section 57 - Fractions of terms of punishment
+58. IPC Section 58 - Offenders sentenced to transportation
+59. IPC Section 59 - Transportation instead of imprisonment
+60. IPC Section 60 - Sentence may be (in certain cases of imprisonment) wholly or partly rigorous or simple
+61. IPC Section 61 - Sentence of forfeiture of property
+62. IPC Section 62 - Forfeiture of property in respect of offenders punishable with death, transportation, or imprisonment
+63. IPC Section 63 - Amount of fine
+64. IPC Section 64 - Sentence of imprisonment for non-payment of fine
+65. IPC Section 65 - Limit to imprisonment for non-payment of fine
+66. IPC Section 66 - Description of imprisonment for non-payment of fine
+67. IPC Section 67 - Imprisonment for non-payment of fine when offence punishable with fine only
+68. IPC Section 68 - Imprisonment to terminate on payment of fine
+69. IPC Section 69 - Termination of imprisonment on payment of proportional part of fine
+70. IPC Section 70 - Fine leviable within six years, or during imprisonment
+71. IPC Section 71 - Limit of punishment of offence made up of several offences
+72. IPC Section 72 - Punishment of person guilty of one of several offences, the judgment stating that it is doubtful of which
+73. IPC Section 73 - Solitary confinement
+74. IPC Section 74 - Limit of solitary confinement
+75. IPC Section 75 - Enhanced punishment for certain offences under Chapter XII or Chapter XVII after previous conviction
+IPC Section 76 - Act done by mistake, believing it justified by law.
+IPC Section 77 - Act of Judge, done in judicial capacity, lawful.
+IPC Section 78 - Act done under authority of judgment or court order.
+IPC Section 79 - Act done by a person justified by legal mistake.
+IPC Section 80 - Accident in doing lawful act without criminal intention.
+IPC Section 81 - Act done to avoid greater harm without criminal intent.
+IPC Section 82 - Act of a child under seven years not punishable.
+IPC Section 83 - Act of child above seven and under twelve years.
+IPC Section 84 - Act of a person of unsound mind not punishable.
+IPC Section 85 - Act of a person intoxicated against his will.
+IPC Section 86 - Act of a voluntarily intoxicated person under specific circumstances.
+IPC Section 87 - Act done with consent, without causing grievous hurt.
+IPC Section 88 - Act done in good faith for another’s benefit.
+IPC Section 89 - Act done for child’s benefit by guardian permission.
+IPC Section 90 - Consent given under fear, misconception, or mistake invalid.
+IPC Section 91 - Act not excusable if causing harm, even with consent.
+IPC Section 92 - Act done in good faith without consent allowed.
+IPC Section 93 - Communication made in good faith not an offence.
+IPC Section 94 - Act done under threat of death not punishable.
+IPC Section 95 - Minor harm acts are not considered punishable offences.
+IPC Section 96 - Right to private defense of body and property.
+IPC Section 97 - Right of private defense against offences against body/property.
+IPC Section 98 - Right of private defense against an insane person’s act.
+IPC Section 99 - Limits to the right of private defense stated clearly.
+IPC Section 100 - When the right of private defense extends to causing death
+IPC Section 101 - Right of private defense causing harm but not death.
+IPC Section 102 - Commencement and continuance of the right to self-defense.
+IPC Section 103 - Private defense allows death to prevent grievous offences.
+IPC Section 104 - Right of private defense excluding causing death.
+IPC Section 105 - Duration of private defense of property explained.
+IPC Section 106 - Right of private defense extending to harming bystanders.
+IPC Section 107 - Definition of abetment and its key elements.
+IPC Section 108 - Who is considered an abettor under IPC?
+IPC Section 109 - Punishment of abetment when no specific provision exists.
+IPC Section 110 - Abetment of an offence, same punishment as offence.
+IPC Section 111 - Liability for consequences of abetted act.
+IPC Section 112 - Abettor’s liability for cumulative offences.
+IPC Section 113 - Abettor’s liability when different effect produced.
+IPC Section 114 - Abettor present during offence commission treated as principal offender.
+IPC Section 115 - Abetment of an offence punishable with death/life imprisonment.
+IPC Section 116 - Abetment of offence punishable with imprisonment.
+IPC Section 117 - Abetment of offence by large groups of persons.
+IPC Section 118 - Concealment of a plan to commit a capital offence.
+IPC Section 119 - Public servant concealing an offence’s design.
+IPC Section 120 - Concealing criminal conspiracy to commit an offence.
+IPC Section 120A - Definition of criminal conspiracy in Indian law.
+IPC Section 120B - Punishment for criminal conspiracy, same as offence.
+IPC Section 121 - Waging war against India, punishable with death.
+IPC Section 121A - Conspiracy to wage war against India.
+IPC Section 122 - Collecting arms for waging war against government.
+IPC Section 123 - Concealing plan to wage war against India.
+IPC Section 124 - Assaulting President, Governor, disrupting lawful governance.
+IPC Section 124A - Sedition: inciting hatred against government punishable severely.
+IPC Section 125 - Waging war against any foreign friendly nation.
+IPC Section 126 - Committing depredation on territories at peace with India.
+IPC Section 127 - Receiving property from war criminals.
+IPC Section 128 - Public servant voluntarily allowing prisoner escape.
+IPC Section 129 - Negligently allowing prisoner escape.
+IPC Section 130 - Aiding escape of prisoners of war.
+IPC Section 131 - Abetment of mutiny by soldier, sailor, airman.
+IPC Section 132 - Abetment of mutiny causing act execution.
+IPC Section 133 - Abetment of desertion by armed forces personnel.
+IPC Section 134 - Abetment of assault on superior officer.
+IPC Section 135 - Abetment of act prejudicial to army discipline.
+IPC Section 136 - Harbouring army deserters or absconders.
+IPC Section 137 - Punishment for unauthorized wearing of military garb.
+IPC Section 138 - Punishment for pretending to be armed forces personnel.
+IPC Section 139 - Punishment for illegal enlistment in the armed forces.
+IPC Section 140 - Using uniform of armed forces unlawfully.
+IPC Section 141 - Definition of unlawful assembly under IPC.
+IPC Section 142 - Who is a member of an unlawful assembly?
+IPC Section 143 - Punishment for being a member of unlawful assembly.
+IPC Section 144 - Power to issue orders prohibiting gatherings in emergencies.
+IPC Section 145 - Rioting: Joining unlawful assembly using force.
+IPC Section 146 - Rioting: Definition and key elements explained.
+IPC Section 147 - Punishment for rioting with force or violence.
+IPC Section 148 - Rioting armed with deadly weapons.
+IPC Section 149 - Offence committed by unlawful assembly members.
+IPC Section 150 - Hiring persons to join an unlawful assembly.
+IPC Section 151 - Knowingly joining an unlawful assembly despite orders.
+IPC Section 152 - Assaulting or obstructing public servant during unlawful assembly.
+IPC Section 153 - Provoking riots through malicious intent.
+IPC Section 154 - Negligence in preventing riots punishable.
+IPC Section 155 - Liabilities for persons engaged in riots.
+IPC Section 156 - Liability of police officers failing to stop riots.
+IPC Section 157 - Harboring offenders engaged in rioting.
+IPC Section 158 - Being armed while committing a riot.
+IPC Section 159 - Definition of affray under IPC.
+IPC Section 160 - Punishment for committing affray in public places.
+IPC Section 161 - Public servant taking illegal gratification punishable.
+IPC Section 162 - Offering bribes for influencing public servants.
+IPC Section 163 - Acceptance of bribes for illegal gratification.
+IPC Section 164 - False evidence given in judicial proceedings.
+IPC Section 165 - Illegal transaction by public servant punishable.
+IPC Section 166 - Public servant disobeying law with intent to cause harm.
+IPC Section 171 - Wearing a garb to impersonate public servants.
+IPC Section 171A - Definition of "candidate" in elections and related offenses.
+IPC Section 171B - Bribery during elections is punishable under this section.
+IPC Section 171C - Undue influence in elections is an offense.
+IPC Section 171D - Personation during elections is punishable.
+IPC Section 171E - Punishment for bribery during elections.
+IPC Section 171F - Punishment for undue influence and personation in elections.
+IPC Section 171G - Publishing false statements about candidates is an offense.
+IPC Section 171H - Illegal expenditure on elections is punishable.
+IPC Section 171I - Failure to maintain election accounts is an offense.
+IPC Section 172 - Absconding to avoid service of summons punishable.
+IPC Section 173 - Preventing service of summons or legal process.
+IPC Section 174 - Non-attendance in obedience to summons or order.
+IPC Section 175 - Omission to produce a document required by law.
+IPC Section 176 - Omission to inform public servant of relevant information.
+IPC Section 177 - Providing false information to a public servant punishable.
+IPC Section 178 - Refusing oath when required by a public servant.
+IPC Section 179 - Refusal to answer public servant's questions.
+IPC Section 180 - Refusing to sign a statement before a public servant.
+IPC Section 181 - False statements made under oath punishable.
+IPC Section 182 - False information given to mislead public servant.
+IPC Section 183 - Resistance to lawful apprehension punishable.
+IPC Section 184 - Obstructing sale of property lawfully attached.
+IPC Section 185 - Illegal purchase or bid at government auction.
+IPC Section 186 - Obstructing public servant in discharge of duty.
+IPC Section 187 - Omission to assist public servant when required.
+IPC Section 188 - Disobedience to an order issued by a public servant.
+IPC Section 189 - Threatening a public servant is punishable.
+IPC Section 190 - Threatening to injure a public servant.
+IPC Section 191 - Giving false evidence or fabricating evidence punishable.
+IPC Section 192 - Fabricating false evidence in a judicial proceeding.
+IPC Section 193 - Punishment for giving false evidence in court.
+IPC Section 194 - False evidence leading to capital punishment.
+IPC Section 195 - Giving or fabricating false evidence to convict someone.
+IPC Section 196 - Using false evidence with malicious intent.
+IPC Section 197 - False entry in public register punishable.
+IPC Section 198 - Using a false certificate is punishable.
+IPC Section 199 - False statements made in official documents.
+IPC Section 200 - Using a false declaration as true.
+IPC Section 201 - Causing disappearance of evidence is punishable.
+IPC Section 202 - Intentional omission of information by a person punishable.
+IPC Section 203 - Giving false information about an offense.
+IPC Section 204 - Destruction of document to prevent its use as evidence.
+IPC Section 205 - False personation for legal purposes punishable.
+IPC Section 206 - Fraudulent removal of property to prevent seizure.
+IPC Section 207 - Fraudulent claim to property punishable.
+IPC Section 208 - Fraudulently obtaining a decree punishable.
+IPC Section 209 - False claims made in court punishable.
+IPC Section 210 - Fraudulent suit punishable under IPC.
+IPC Section 211 - False charge of offense punishable.
+IPC Section 212 - Harboring an offender is punishable.
+IPC Section 213 - Taking a bribe to screen an offender.
+IPC Section 214 - Offering a bribe to screen an offender.
+IPC Section 215 - Taking a gift to recover stolen property.
+IPC Section 216 - Harboring an offender punishable.
+IPC Section 217 - Public servant disobeying law to protect an offender.
+IPC Section 218 - Public servant fabricating false record to save an offender.
+IPC Section 219 - False judgment by a public servant.
+IPC Section 220 - Confinement by a public servant without lawful authority.
+IPC Section 221 - Public servant illegally omitting action against an offender.
+IPC Section 222 - Public servant illegally releasing an offender.
+IPC Section 223 - Escape of an offender from custody punishable.
+IPC Section 224 - Resistance to arrest by an offender.
+IPC Section 225 - Escape from lawful custody punishable.
+IPC Section 226 - Unlawful return from transportation punishable.
+IPC Section 227 - Violation of conditional pardon punishable.
+IPC Section 228 - Intentional insult or interruption in a court proceeding.
+IPC Section 229 - Personation of another person in court.
+IPC Section 230 - Definition of "coin" under IPC.
+IPC Section 231 - Counterfeiting Indian coins is punishable.
+IPC Section 232 - Counterfeiting foreign coins is an offense.
+IPC Section 233 - Making instruments for counterfeiting Indian coins.
+IPC Section 234 - Making instruments for counterfeiting foreign coins.
+IPC Section 235 - Possession of instruments for counterfeiting.
+IPC Section 236 - Abetting counterfeiting is punishable.
+IPC Section 237 - Importing counterfeit coins punishable.
+IPC Section 238 - Fraudulently diminishing coin weight.
+IPC Section 239 - Possessing diminished coin punishable.
+IPC Section 240 - Delivering counterfeit coins punishable.
+IPC Section 241 - Fraudulently using counterfeit coin punishable
+IPC Section 251 - Possession of counterfeit coins with knowledge is punishable.
+IPC Section 252 - Possession of counterfeit coins with intent to use.
+IPC Section 253 - Delivering counterfeit coins knowingly is punishable.
+IPC Section 254 - Melting or altering Indian coins is punishable.
+IPC Section 255 - Counterfeiting government stamps punishable.
+IPC Section 256 - Possessing counterfeit government stamps punishable.
+IPC Section 257 - Making or possessing counterfeit stamp-making instruments.
+IPC Section 258 - Selling or possessing counterfeit stamps punishable.
+IPC Section 259 - Having fake government-stamped paper punishable.
+IPC Section 260 - Using counterfeit government stamps is an offense.
+IPC Section 261 - Fraudulent effacement of government stamps punishable.
+IPC Section 262 - Possessing stamps fraudulently removed from documents.
+IPC Section 263 - Erasure of government stamp to reuse punishable.
+IPC Section 264 - Fraudulent use of deleted government stamp.
+IPC Section 265 - Counterfeiting weights and measures punishable.
+IPC Section 266 - Possessing or selling false weights punishable.
+IPC Section 267 - Making or using false weights punishable.
+IPC Section 268 - Public nuisance defined under IPC.
+IPC Section 269 - Negligent act likely to spread infection punishable.
+IPC Section 270 - Malignant act to spread disease punishable.
+IPC Section 271 - Disobeying quarantine rule punishable.
+IPC Section 272 - Adulterating food or drink is punishable.
+IPC Section 273 - Selling noxious food or drink punishable.
+IPC Section 274 - Adulterating drugs is an offense.
+IPC Section 275 - Selling adulterated drugs is punishable.
+IPC Section 276 - Selling drugs with wrongful knowledge punishable.
+IPC Section 277 - Fouling public water supply punishable.
+IPC Section 278 - Making air poisonous punishable.
+IPC Section 279 - Rash driving endangering human life punishable.
+IPC Section 280 - Rash navigation of a vessel punishable.
+IPC Section 281 - Exhibition of false lights punishable.
+IPC Section 282 - Conveying persons in dangerous conditions punishable.
+IPC Section 283 - Obstructing public ways punishable.
+IPC Section 284 - Handling poisonous substances negligently punishable.
+IPC Section 285 - Handling fire or combustible matter negligently punishable.
+IPC Section 286 - Negligent handling of explosives punishable.
+IPC Section 287 - Handling machinery negligently punishable.
+IPC Section 288 - Negligent conduct regarding building construction punishable.
+IPC Section 289 - Negligent conduct regarding animals punishable.
+IPC Section 290 - Punishment for public nuisance in cases not specified.
+IPC Section 291 - Continuing public nuisance punishable.
+IPC Section 292 - Sale of obscene books punishable.
+IPC Section 293 - Sale of obscene objects to young persons punishable.
+IPC Section 294 - Obscene acts or songs in public punishable.
+IPC Section 295 - Destroying religious places or objects punishable.
+IPC Section 296 - Disturbing religious assemblies punishable.
+IPC Section 297 - Trespassing on burial places punishable.
+IPC Section 298 - Hurting religious feelings punishable.
+IPC Section 299 - Definition of culpable homicide.
+IPC Section 300 - Definition of murder under IPC.
+IPC Section 301 - Culpable homicide’s effect on unintended persons.
+IPC Section 302 - Punishment for murder under IPC.
+IPC Section 303 - Murder by life-convict punishable with death.
+IPC Section 304 - Punishment for culpable homicide not amounting to murder.
+IPC Section 305 - Abetment of suicide by a child or insane person.
+IPC Section 306 - Abetment of suicide punishable.
+IPC Section 307 - Attempt to murder punishable.
+IPC Section 308 - Attempt to commit culpable homicide punishable.
+IPC Section 309 - Attempt to commit suicide punishable.
+IPC Section 310 - Definition of theft under IPC.
+IPC Section 311 - Punishment for theft under IPC.
+IPC Section 312 - Causing miscarriage with a woman’s consent punishable.
+IPC Section 313 - Causing miscarriage without consent punishable.
+IPC Section 314 - Death caused by miscarriage punishable.
+IPC Section 315 - Act done to prevent child being born alive.
+IPC Section 316 - Causing death of unborn child punishable.
+IPC Section 317 - Abandonment of child under twelve punishable.
+IPC Section 318 - Concealing birth of child punishable.
+IPC Section 319 - Definition of hurt under IPC.
+IPC Section 320 - Definition of grievous hurt.
+IPC Section 321 - Voluntarily causing hurt punishable.
+IPC Section 322 - Voluntarily causing grievous hurt punishable.
+IPC Section 323 - Punishment for voluntarily causing hurt.
+IPC Section 324 - Voluntarily causing hurt using weapons punishable.
+IPC Section 325 - Voluntarily causing grievous hurt punishable.
+IPC Section 326 - Voluntarily causing grievous hurt using dangerous weapons.
+IPC Section 327 - Causing hurt to extort property punishable.
+IPC Section 328 - Administering poison with intent to harm punishable.
+IPC Section 329 - Causing grievous hurt to extort property punishable.
+IPC Section 330 - Voluntarily causing hurt to extract confession punishable.
+IPC Section 331 - Voluntarily causing grievous hurt for confession punishable.
+IPC Section 332 - Causing hurt to deter public servant punishable.
+IPC Section 333 - Causing grievous hurt to deter public servant punishable.
+IPC Section 334 - Hurting someone due to provocation punishable.
+IPC Section 335 - Causing grievous hurt due to provocation punishable.
+IPC Section 336 - Act endangering human life punishable.
+IPC Section 337 - Causing hurt by endangering life punishable.
+IPC Section 338 - Causing grievous hurt by rash or negligent act.
+IPC Section 339 - Definition of wrongful restraint.
+IPC Section 340 - Definition of wrongful confinement.
+IPC Section 341 - Punishment for wrongful restraint.
+IPC Section 342 - Punishment for wrongful confinement.
+IPC Section 343 - Wrongful confinement for three or more days.
+IPC Section 344 - Wrongful confinement for ten or more days.
+IPC Section 345 - Wrongful confinement for purpose of extorting property punishable.
+IPC Section 346 - Wrongful confinement in secret punishable.
+IPC Section 347 - Wrongful confinement to extort confession or compel restoration.
+IPC Section 348 - Wrongful confinement to extort information or confession.
+IPC Section 349 - Definition of force under IPC.
+IPC Section 350 - Definition of criminal force.
+IPC Section 351 - Definition of assault.
+IPC Section 352 - Punishment for assault or use of criminal force.
+IPC Section 353 - Assault to deter public servant from duty punishable.
+IPC Section 354 - Assault or criminal force on woman with intent to outrage modesty.
+IPC Section 355 - Assault to dishonor person punishable.
+IPC Section 356 - Assault with intent to commit theft punishable.
+IPC Section 357 - Assault to wrongfully confine person punishable.
+IPC Section 358 - Assault by someone under provocation punishable.
+IPC Section 359 - Definition of kidnapping under IPC.
+IPC Section 360 - Kidnapping from India.
+IPC Section 361 - Kidnapping from lawful guardianship.
+IPC Section 362 - Definition of abduction.
+IPC Section 363 - Punishment for kidnapping.
+IPC Section 364 - Kidnapping with intent to murder punishable.
+IPC Section 365 - Kidnapping or abduction to secretly confine punishable.
+IPC Section 366 - Kidnapping, abduction to compel marriage punishable.
+IPC Section 367 - Kidnapping to subject a person to grievous hurt.
+IPC Section 368 - Wrongful confinement knowing it to be kidnapped person.
+IPC Section 369 - Kidnapping a child with intent to steal property.
+IPC Section 370 - Trafficking of persons punishable.
+IPC Section 371 - Habitual dealing in slaves punishable.
+IPC Section 372 - Selling minor for prostitution or other immoral purposes.
+IPC Section 373 - Buying minor for prostitution or other immoral purposes.
+IPC Section 374 - Unlawful compulsory labor punishable.
+IPC Section 375 - Definition of rape under IPC.
+IPC Section 376 - Punishment for rape under IPC.
+IPC Section 377 - Unnatural offenses punishable.
+IPC Section 378 - Definition of theft.
+IPC Section 379 - Punishment for theft.
+IPC Section 380 - Theft in dwelling house punishable.
+IPC Section 381 - Theft by clerk or servant punishable.
+IPC Section 382 - Theft after preparation made for causing death.
+IPC Section 383 - Definition of extortion.
+IPC Section 384 - Punishment for extortion.
+IPC Section 385 - Extortion by threat punishable.
+IPC Section 386 - Extortion by putting person in fear of death.
+IPC Section 387 - Extortion by threatening life punishable.
+IPC Section 388 - Extortion by threatening accusation of offense.
+IPC Section 389 - Extortion by threat of accusation punishable.
+IPC Section 390 - Definition of robbery.
+IPC Section 391 - Definition of dacoity.
+IPC Section 392 - Punishment for robbery.
+IPC Section 393 - Attempt to commit robbery punishable.
+IPC Section 394 - Causing hurt while committing robbery punishable.
+IPC Section 395 - Punishment for dacoity.
+IPC Section 396 - Dacoity with murder punishable.
+IPC Section 397 - Robbery or dacoity with attempt to cause death.
+IPC Section 398 - Armed robbery or dacoity punishable.
+IPC Section 399 - Preparation to commit dacoity punishable.
+IPC Section 400 - Belonging to a gang of dacoits punishable.
+IPC Section 401 - Belonging to a gang of thieves punishable.
+IPC Section 402 - Assembling for purpose of committing dacoity punishable.
+IPC Section 403 - Dishonest misappropriation of property punishable.
+IPC Section 404 - Dishonest misappropriation of property after death punishable.
+IPC Section 405 - Definition of criminal breach of trust.
+IPC Section 406 - Punishment for criminal breach of trust.
+IPC Section 407 - Criminal breach of trust by carrier or warehouse keeper.
+IPC Section 408 - Criminal breach of trust by clerk or servant.
+IPC Section 409 - Criminal breach of trust by public servant or banker.
+IPC Section 410 - Definition of stolen property.
+IPC Section 411 - Dishonestly receiving stolen property punishable.
+IPC Section 412 - Receiving property from dacoity punishable.
+IPC Section 413 - Habitually dealing in stolen property punishable.
+IPC Section 414 - Assisting in concealment of stolen property punishable.
+IPC Section 415 - Definition of cheating.
+IPC Section 416 - Definition of cheating by personation.
+IPC Section 417 - Punishment for cheating.
+IPC Section 418 - Cheating with intent to defraud owner punishable.
+IPC Section 419 - Punishment for cheating by personation.
+IPC Section 420 - Cheating and dishonestly inducing delivery of property.
+IPC Section 421 - Dishonest removal of property to prevent distribution.
+IPC Section 422 - Dishonest prevention of debt collection punishable.
+IPC Section 423 - Fraudulent execution of deed of transfer.
+IPC Section 424 - Dishonest concealment of property punishable.
+IPC Section 425 - Definition of mischief.
+IPC Section 426 - Punishment for mischief.
+IPC Section 427 - Mischief causing damage exceeding fifty rupees.
+IPC Section 428 - Mischief by killing or maiming an animal.
+IPC Section 429 - Mischief by killing cattle or other valuable animals.
+IPC Section 430 - Mischief by causing water supply disruption punishable.
+IPC Section 431 - Mischief by causing road or bridge obstruction.
+IPC Section 432 - Mischief by causing flood or water diversion.
+IPC Section 433 - Mischief by damaging machinery or public works.
+IPC Section 434 - Mischief by destroying landmarks fixed by government.
+IPC Section 435 - Mischief by fire or explosives causing property damage.
+IPC Section 436 - Mischief by fire or explosive to destroy dwelling.
+IPC Section 437 - Mischief to destroy vessel or navigational structures.
+IPC Section 438 - Mischief to destroy railway or transportation structures.
+IPC Section 439 - Mischief related to explosives affecting human safety.
+IPC Section 440 - Mischief committed with intent to cause hurt.
+IPC Section 441 - Definition of criminal trespass.
+IPC Section 442 - Definition of house trespass.
+IPC Section 443 - Definition of lurking house trespass.
+IPC Section 444 - Definition of lurking house trespass by night.
+IPC Section 445 - Definition of house-breaking.
+IPC Section 446 - Definition of house-breaking by night.
+IPC Section 447 - Punishment for criminal trespass.
+IPC Section 448 - Punishment for house trespass.
+IPC Section 449 - House trespass to commit an offense punishable.
+IPC Section 450 - House trespass to commit a life-imprisonable offense.
+IPC Section 451 - House trespass to commit an offense of assault.
+IPC Section 452 - House trespass to cause hurt or wrongful restraint.
+IPC Section 453 - House-breaking punishable under IPC.
+IPC Section 454 - Lurking house trespass punishable.
+IPC Section 455 - Lurking house trespass with preparation to hurt punishable.
+IPC Section 456 - House-breaking by night punishable.
+IPC Section 457 - House-breaking by night for offense punishable.
+IPC Section 458 - Lurking house trespass by night punishable.
+IPC Section 459 - House-breaking or trespass causing grievous hurt.
+IPC Section 460 - House-breaking by night with death caused.
+IPC Section 461 - Dishonest breaking open of property punishable.
+IPC Section 462 - Trespassing into property by an entrusted person punishable.
+IPC Section 463 - Definition of forgery under IPC.
+IPC Section 464 - Making false documents punishable.
+IPC Section 465 - Punishment for forgery.
+IPC Section 466 - Forgery of records or court documents punishable.
+IPC Section 467 - Forgery of valuable security or wills punishable.
+IPC Section 468 - Forgery for the purpose of cheating punishable.
+IPC Section 469 - Forgery to harm reputation punishable.
+IPC Section 470 - Definition of forged documents.
+IPC Section 471 - Using forged documents as genuine punishable.
+IPC Section 472 - Making counterfeit seals or documents punishable.
+IPC Section 473 - Possession of counterfeit seal or document punishable.
+IPC Section 474 - Possession of forged documents with fraudulent intent.
+IPC Section 475 - Counterfeiting government seals punishable.
+IPC Section 476 - Counterfeiting court records punishable.
+IPC Section 477 - Fraudulent cancellation of official records punishable.
+IPC Section 478 - Fraudulent concealment of official documents punishable.
+IPC Section 479 - False trade descriptions punishable.
+IPC Section 480 - Counterfeiting trademarks punishable.
+IPC Section 481 - Using counterfeit trademarks punishable.
+IPC Section 482 - Possession of instruments to counterfeit trademarks punishable.
+IPC Section 483 - Counterfeiting property marks punishable.
+IPC Section 484 - Counterfeiting currency notes punishable.
+IPC Section 485 - Possession of counterfeit currency punishable.
+IPC Section 486 - Selling counterfeit currency notes punishable.
+IPC Section 487 - Forgery in respect of valuable securities punishable.
+IPC Section 488 - Making or possessing counterfeit stamps punishable.
+IPC Section 489 - Counterfeiting banknotes punishable.
+IPC Section 490 - Possession of counterfeit banknotes punishable.
+IPC Section 491 - Fraudulent use of banknotes punishable.
+IPC Section 492 - Sale of adulterated goods punishable.
+IPC Section 493 - Deceitful marriage promise to cohabit punishable.
+IPC Section 494 - Marrying again during spouse’s lifetime punishable.
+IPC Section 495 - Concealing former marriage at the time of second marriage.
+IPC Section 496 - Fraudulent marriage without lawful grounds punishable.
+IPC Section 497 - Adultery punishable under IPC.
+IPC Section 498 - Enticing married woman for illicit relations punishable.
+IPC Section 499 - Definition of defamation under IPC.
+IPC Section 500 - Punishment for defamation.
+IPC Section 501 - Printing defamatory content punishable.
+IPC Section 502 - Sale of defamatory printed matter punishable.
+IPC Section 503 - Criminal intimidation punishable.
+IPC Section 504 - Intentional insult to provoke breach of peace punishable.
+IPC Section 505 - Statements creating public mischief punishable.
+IPC Section 506 - Punishment for criminal intimidation.
+IPC Section 507 - Criminal intimidation through anonymous communication punishable.
+IPC Section 508 - Act causing person to believe they’re being divinely threatened.
+IPC Section 509 - Insulting modesty of a woman punishable.
+IPC Section 510 - Drunken behavior in public punishable.
+IPC Section 511 - Attempt to commit an offense punishable.
